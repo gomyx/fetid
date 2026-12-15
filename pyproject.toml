@@ -1,0 +1,4 @@
+[project]
+name = "fetid"
+version = "0.1.0"
+description = "fetid - issuer match for TLS certificates, in Python"
